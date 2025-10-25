@@ -1,0 +1,45 @@
+{
+    "style": "Comic style",
+    "color": "trắng đen",
+    "project_name": "Cú Lừa 'Trên Trời Rơi Xuống'",
+    "scene_info": {
+      "scene_number": 4,
+      "scene_title": "Cái Bẫy Sập Xuống",
+      "prompt_type": "Image Generation Prompt"
+    },
+    "prompt_details": {
+      "main_prompt": {
+        "vi": "Góc quay cận cảnh đầy kịch tính, tập trung vào khuôn mặt sững sờ, kinh hoàng của Minh, một thiếu niên Việt Nam. Cậu đang ngồi co ro trên giường trong phòng ngủ tối tăm, ánh sáng lạnh lẽo duy nhất hắt ra từ màn hình điện thoại đang cầm trên tay. Trên màn hình điện thoại, dòng thông báo lỗi 'Bạn không thể gửi tin nhắn cho người này nữa' hiển thị một cách tàn nhẫn. Đôi mắt Minh mở to, đồng tử co lại, phản chiếu ánh sáng từ màn hình, chứa đầy sự hoảng loạn và nỗi đau đớn khi nhận ra mình đã bị lừa. Vài tờ tiền 500.000 VNĐ nằm vương vãi trên ga giường bên cạnh cậu, như một lời chế nhạo. Bối cảnh hoàn toàn mờ đi, nhấn mạnh sự sụp đổ và cô lập của nhân vật.",
+        "en": "A dramatic, intense close-up shot focusing on the horrified and devastated face of Minh, a Vietnamese teenage boy. He is sitting huddled on his bed in a dark bedroom, illuminated only by the cold, harsh light from the smartphone he's holding. On the phone's screen, the cruel error message 'You can no longer send messages to this person' is starkly displayed. Minh's eyes are wide, pupils constricted, reflecting the screen's light, filled with dawning panic and the crushing realization that he has been scammed. A few 500,000 VND banknotes are scattered on the bedsheet next to him, a mocking reminder of his loss. The background is completely out of focus, emphasizing the character's emotional breakdown and isolation."
+      },
+      "key_elements": {
+        "shot_type": "Extreme Close-Up on face, or Tight Medium Shot",
+        "subject": {
+          "name": "Minh",
+          "appearance": "Vietnamese teenage boy, casual home clothes",
+          "emotion": "Devastated, horrified, shocked, panicked, regretful, world-collapsing moment",
+          "posture": "Huddled, frozen in shock, hands possibly trembling while holding the phone"
+        },
+        "setting": "Dark teenager's bedroom at night. Focus is on the bed.",
+        "lighting": "Chiaroscuro, high contrast. The single light source is the smartphone screen, casting a cold, blueish-white light onto Minh's face.",
+        "key_props": [
+          {
+            "item": "Smartphone",
+            "description": "The screen is on, clearly showing a chat interface with the error message 'Bạn không thể gửi tin nhắn cho người này nữa' or its English equivalent."
+          }
+        ],
+        "mood_and_atmosphere": "Devastating, tense, dramatic, heartbreaking, lonely, moment of horrible realization.",
+        "style": "Photorealistic, cinematic, raw emotion, high detail."
+      },
+      "negative_prompt": {
+        "vi": "bình tĩnh, vui vẻ, hoạt hình, mỉm cười, ánh sáng ban ngày, phòng sáng, gọn gàng, nhiều hơn một người, tay xấu, biến dạng.",
+        "en": "calm, happy, smiling, cartoon, anime, daytime, bright room, tidy, more than one person, bad hands, deformed."
+      },
+      "technical_parameters": {
+        "aspect_ratio": "16:9 (Cinematic Widescreen)",
+        "render_engine_suggestion": "Use an AI model excelling at photorealism and capturing subtle, intense human emotions, like Midjourney or Stable Diffusion with a cinematic checkpoint."
+      }
+    },
+    "model": "gemini-2.5-flash-image-preview",
+    "image_save_path": "image/generated_chat_image-chuyen-tien1.png"
+  }

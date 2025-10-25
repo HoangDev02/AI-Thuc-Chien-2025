@@ -1,0 +1,30 @@
+{
+  "image_prompt": {
+    "style": "Comic style",
+    "lineart": "clean lineart",
+    "character": {
+      "age": "teenage",
+      "gender": "boy",
+      "ethnicity": "Vietnamese",
+      "hair_style": "short messy",
+      "hair_color": "black",
+      "eye_description": "dark brown eyes",
+      "facial_features": "focused eyes, slight frown of concentration",
+      "expression": "intense concentration"
+    },
+    "outfit": "wearing a simple t-shirt and shorts",
+    "pose": "sitting in a gaming chair, leaning forward, hands on keyboard and mouse",
+    "background": "messy bedroom with game posters on the wall, the main light source is the glowing computer screen",
+    "shot_type": "medium shot",
+    "angle": "eye-level angle",
+    "lighting": "dramatic lighting from the computer screen casting shadows in the room",
+    "visual_effects": "glowing particles from the screen",
+    "color_palette": "color",
+    "mood": "focused, intense",
+    "quality": "highly detailed, professional comic art, 8K",
+    "negative_prompt": "--no blur, bad anatomy, extra limbs, deformed, low quality, Western 3D style, realistic photo"
+  },
+  "model": "gemini-2.5-flash-image-preview",
+  "image_save_path": "image/generated_chat_image.png"
+}
+   

@@ -1,0 +1,48 @@
+{
+    "style": "Anime/Manga style",
+  "lineart": "clean lineart",
+  "character": {
+    "age": "16-year-old",
+    "gender": "male",
+    "ethnicity": "Vietnamese",
+    "hair": {
+      "style": "messy, layered short",
+      "color": "black hair"
+    },
+    "eyes": {
+      "description": "large, expressive brown eyes, wide with captivated excitement"
+    },
+    "facial_features": "roundish face with a slight blush",
+    "expression": "a hopeful, open-mouthed smile"
+  },
+  "outfit": {
+    "description": "wearing an oversized grey hoodie"
+  },
+  "composition": {
+    "pose": "leaning close to his smartphone, holding it with both hands",
+    "background": "messy but cozy bedroom background with glowing computer monitor and gaming posters",
+    "shot_type": "medium close-up shot",
+    "angle": "eye-level angle"
+  },
+  "lighting": {
+    "style": "strong, cool blue light from the phone screen illuminating his face"
+  },
+  "effects": {
+    "visual_effects": "sparkle effects in his eyes and a small 'gift box' icon in a thought bubble"
+  },
+  "format": {
+    "color": "full color",
+    "mood": "hopeful and gullible mood",
+    "quality": [
+      "highly detailed",
+      "professional comic art",
+      "8K"
+    ]
+  },
+
+    "prompt": "Manga style, clean lineart, 16 years old male Vietnamese character, short, slightly messy black hair, sharp, focused dark brown eyes, angular jawline, intense, focused expression, wearing a simple t-shirt, sitting at a desk with hands on keyboard and mouse, in a slightly messy bedroom with posters on the wall, medium close-up shot, low angle, dramatic lighting from the computer monitor, reflections of the game in his eyes, color, intense and immersive mood, highly detailed, professional comic art, 8K --no blur, bad anatomy, extra limbs, deformed, low quality, Western 3D style, realistic photo"
+    "negative_prompt": "--no blur, bad anatomy, extra limbs, deformed, low quality, Western 3D style, realistic photo",
+    "model": "gemini-2.5-flash-image-preview",
+    "image_save_path": "generated_chat_image.png"
+}
+   

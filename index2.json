@@ -1,0 +1,78 @@
+{
+  "style": "Comic style",
+        "project_name": "Cú Lừa 'Trên Trời Rơi Xuống'",
+        "scene_info": {
+          "scene_number": 2,
+          "scene_title": "Mồi Câu Bất Ngờ",
+          "scene_summary": "Nhân vật chính Minh, trong lúc đang chơi game, bất ngờ nhận được một tin nhắn lừa đảo thông báo trúng thưởng iPhone 18 Pro Max, khơi dậy sự tò mò và phấn khích ban đầu."
+        },
+        "setting": {
+          "environment_type": "Digital / In-game",
+          "game_name": "Chiến Thần Vũ Trụ",
+          "description": "Giao diện một game online, thể loại MMORPG (nhập vai trực tuyến nhiều người chơi) với phong cách kết hợp giữa khoa học viễn tưởng và fantasy. Môi trường trong game là một quảng trường thành phố ảo, lộng lẫy, rực rỡ ánh sáng và có nhiều người chơi khác đi lại. Giao diện người dùng (UI) phức tạp với thanh máu, kỹ năng, bản đồ mini và khung chat."
+        },
+        "characters_in_scene": [
+          {
+            "character_name": "Minh",
+            "role": "Nhân vật chính (người chơi)",
+            "on_screen_presence": "Chỉ thấy nhân vật trong game của Minh (tên 'Minh_Siêu_Cấp') và các hành động của cậu qua con trỏ chuột, bàn phím.",
+            "emotional_arc": "Từ trạng thái thư giãn, tập trung -> Ngạc nhiên, sững sờ -> Hoài nghi -> Phấn khích, tim đập nhanh."
+          },
+          {
+            "character_name": "Vua_Game_Thien_Ha",
+            "role": "Kẻ lừa đảo (ẩn danh)",
+            "on_screen_presence": "Chỉ xuất hiện dưới dạng một nickname trong cửa sổ chat riêng. Nickname có biểu tượng vương miện đặc biệt, không chuẩn của game.",
+            "emotional_arc": "N/A"
+          }
+        ],
+        "key_events": [
+          {
+            "event_id": "2.1",
+            "description": "Nhân vật 'Minh_Siêu_Cấp' đang đứng yên tại quảng trường, con trỏ chuột đang di chuyển sắp xếp vật phẩm trong hòm đồ.",
+            "timing": "Đầu cảnh"
+          },
+          {
+            "event_id": "2.2",
+            "description": "Một tiếng 'BING!' sắc, khô, khác biệt với âm thanh game vang lên. Một cửa sổ chat riêng bật lên ở góc màn hình.",
+            "timing": "Gây chú ý"
+          },
+          {
+            "event_id": "2.3",
+            "description": "Cửa sổ chat hiển thị người gửi là 'Vua_Game_Thien_Ha'. Nội dung tin nhắn về việc trúng thưởng iPhone 18 Pro Max hiện ra.",
+            "timing": "Mồi câu được tung ra"
+          },
+          {
+            "event_id": "2.4",
+            "description": "Minh có hành động dừng lại đột ngột (con trỏ chuột đứng im). Cảnh quay có thể mô phỏng hiệu ứng dụi mắt (làm mờ nhẹ màn hình rồi rõ lại).",
+            "timing": "Phản ứng của nạn nhân"
+          },
+          {
+            "event_id": "2.5",
+            "description": "Minh gõ nhanh vào kênh chat chung để hỏi những người chơi khác nhưng không ai nhận được tin nhắn tương tự.",
+            "timing": "Kiểm chứng thông tin (nhưng thất bại)"
+          },
+          {
+            "event_id": "2.6",
+            "description": "Minh quay lại cửa sổ chat riêng, gõ tin nhắn trả lời 'Thật không ạ?'. Có thể thấy con trỏ chuột hơi run khi gõ.",
+            "timing": "Mắc câu"
+          }
+        ],
+        "visual_style": {
+          "color_palette": "Màu sắc trong game rực rỡ, sống động. Cửa sổ chat lừa đảo có màu vàng gold chói, nổi bật một cách bất thường so với UI chung của game.",
+          "camera_focus": "Lúc đầu, góc nhìn toàn cảnh giao diện game. Khi tin nhắn xuất hiện, camera zoom cận cảnh vào cửa sổ chat. Tập trung vào các từ khóa được tô đậm như 'IPHONE 18 PRO MAX'.",
+          "text_and_graphics": "Font chữ trong tin nhắn lừa đảo cố gắng bắt chước font game nhưng có thể có lỗi nhỏ. Các từ khóa quan trọng được viết IN HOA, **in đậm** và có thêm các emoji ✨📱 để tăng độ tin cậy giả tạo."
+        },
+        "audio_design": {
+          "background_music": "Nhạc nền game hùng tráng, du dương. Khi có thông báo 'BING!', nhạc nền tạm thời nhỏ lại để nhấn mạnh sự kiện.",
+          "sound_effects": [
+            "Tiếng 'BING!' của thông báo.",
+            "Tiếng gõ bàn phím lách cách, lúc đầu bình thường, sau đó nhanh và dồn dập.",
+            "Hiệu ứng âm thanh mô phỏng tiếng tim đập nhanh khi Minh đọc tin nhắn."
+          ],
+          "dialogue": "Toàn bộ hội thoại diễn ra dưới dạng văn bản trên màn hình."
+        },
+        
+  "model": "gemini-2.5-flash-image-preview",
+  "image_save_path": "image/generated_chat_image.png"
+}
+   

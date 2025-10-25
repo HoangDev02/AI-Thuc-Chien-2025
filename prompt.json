@@ -1,0 +1,47 @@
+{
+    "style": "Anime/Manga style",
+    "color": "trắng đen",
+    "project_name": "Cú Lừa 'Trên Trời Rơi Xuống'",
+    "scene_info": {
+      "scene_number": "4.5",
+      "scene_title": "Lời Thú Tội Giận Dữ",
+      "prompt_type": "Image Generation Prompt"
+    },
+    "prompt_details": {
+      "main_prompt": {
+        "vi": "Một cảnh quay điện ảnh đầy cảm xúc, hai thiếu niên Việt Nam ('Nhân' và 'Hoàng') trong một góc sân trường vắng vẻ vào buổi chiều tà. Nhân, trong bộ đồng phục học sinh, đứng dựa lưng vào một bức tường bê tông, khuôn mặt cậu hằn lên vẻ tức giận tột độ, pha lẫn sự xấu hổ và uất ức. Nắm đấm của cậu siết chặt, quai hàm bạnh ra khi đang thú nhận câu chuyện của mình. Hoàng, bạn của cậu, đang ngồi trên một chiếc ghế đá gần đó, người hơi rướn về phía trước, ánh mắt lộ rõ vẻ sững sờ và lo lắng, đang tập trung lắng nghe. Ánh nắng vàng của buổi hoàng hôn tạo ra những chiếc bóng dài, đổ bóng lên hai nhân vật, tạo nên một khung cảnh kịch tính. Trọng tâm của bức ảnh là biểu cảm giận dữ của Nhân và phản ứng của Hoàng.",
+        "en": "A dramatic and emotional cinematic shot. Two Vietnamese teenage boys ('Nhan' and 'Hoang') are in a deserted corner of a schoolyard during the late afternoon golden hour. Nhan, wearing a school uniform, leans against a concrete wall, his face is a mask of intense anger, mixed with shame and frustration. His fists are clenched, his jaw is tight as he confesses his story. His friend, Hoang, sits on a nearby bench, leaning forward with a look of shock and concern on his face, listening intently. The golden hour sunlight casts long, dramatic shadows, creating a high-contrast scene. The focus is on Nhan's enraged expression and Hoang's concerned reaction."
+      },
+      "key_elements": {
+        "shot_type": "Medium Shot, Eye-Level, Two-shot",
+        "subjects": [
+          {
+            "name": "Nhân",
+            "appearance": "Vietnamese teenage boy, school uniform",
+            "emotion": "Furious, angry, self-loathing, frustrated, ashamed",
+            "posture": "Tense, fists clenched, jaw tight, leaning against a wall"
+          },
+          {
+            "name": "Hoàng",
+            "appearance": "Vietnamese teenage boy, school uniform",
+            "emotion": "Shocked, concerned, worried, attentive",
+            "posture": "Sitting on a bench, leaning forward, focused on Nhân"
+          }
+        ],
+        "setting": "A quiet, slightly desolate corner of a schoolyard (e.g., near bleachers, a concrete wall, under a large tree).",
+        "lighting": "Golden hour, late afternoon. Warm, dramatic lighting with long shadows and high contrast. Light source is low in the sky.",
+        "mood_and_atmosphere": "Tense, dramatic, emotional, serious, confessional, regretful.",
+        "style": "Photorealistic, cinematic, emotional, high detail."
+      },
+      "negative_prompt": {
+        "vi": "vui vẻ, hoạt hình, phong cách anime, phi thực tế, biến dạng, tay xấu, thừa ngón, mặt cười, không có cảm xúc, ánh sáng phẳng, mờ.",
+        "en": "happy, cheerful, cartoon, anime style, unrealistic, deformed, bad hands, extra fingers, smiling faces, emotionless, flat lighting, blurry."
+      },
+      "technical_parameters": {
+        "aspect_ratio": "16:9 (Cinematic widescreen)",
+        "render_engine_suggestion": "Use a model capable of capturing nuanced human emotions and cinematic lighting, like Midjourney V6 or Stable Diffusion with a photorealistic checkpoint."
+      }
+    },
+    "model": "gemini-2.5-flash-image-preview",
+    "image_save_path": "image/generated_chat_image-hoi-thoai.png"
+  }

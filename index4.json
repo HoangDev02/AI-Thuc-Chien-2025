@@ -1,0 +1,41 @@
+{
+  "style": "Comic style",  
+  "project_name": "Cú Lừa 'Trên Trời Rơi Xuống'",
+    "scene_info": {
+      "scene_number": "2.5",
+      "scene_title": "Tin Nhắn Nhanh Cho Bạn Thân",
+      "prompt_type": "Image Generation Prompt"
+    },
+    "prompt_details": {
+      "main_prompt": {
+        "vi": "Góc nhìn thứ nhất (POV) từ Minh, nhìn xuống chiếc điện thoại thông minh đang cầm trên tay. Hai bàn tay của cậu là một vệt mờ chuyển động, các ngón tay đang gõ cực nhanh trên bàn phím ảo. Màn hình điện thoại sáng rực trong một căn phòng tối, hiển thị giao diện một ứng dụng chat (giống Messenger/Zalo). Khung chat với người bạn tên 'Khoa' đang mở. Avatar của Khoa là một nhân vật anime nam, ngầu, tóc bạc, mắt sắc. Hậu cảnh là phòng ngủ của một thiếu niên, được làm mờ nhẹ, có thể thấy ánh sáng nhiều màu sắc hắt ra từ màn hình máy tính chơi game. Ánh sáng xanh từ màn hình điện thoại chiếu lên hai bàn tay. Cảm giác cực kỳ phấn khích, khẩn trương. Phong cách siêu thực, chi tiết cao, có hiệu ứng motion blur trên các ngón tay.",
+        "en": "Cinematic POV shot from the perspective of a teenager (Minh), looking down at his smartphone. His hands are a blur of motion, fingers typing frantically on the virtual keyboard. The phone screen is the main light source, brightly illuminating his hands with a cool blue glow in a dark room. The screen displays a chat app interface (like Messenger or Zalo) open to a conversation with a contact named 'Khoa'. Khoa's avatar is a cool male anime character with silver hair and sharp eyes. The background is a softly blurred teenager's bedroom, with the colorful ambient glow from a gaming PC monitor visible. The mood is one of frantic excitement and urgency. Photorealistic, highly detailed, motion blur on the fingers."
+      },
+      "key_elements": {
+        "shot_type": "Point of View (POV), Close-up on smartphone",
+        "subject": "Teenager's hands holding a smartphone",
+        "action": "Typing frantically, fast, motion blur on fingers",
+        "setting": "Dark teenager's bedroom at night",
+        "lighting": "Screen-lit, cinematic, high contrast, primary light is the phone's blue glow, secondary ambient light from a gaming monitor in the background",
+        "on_screen_content": {
+          "app_interface": "Modern chat app (similar to Messenger or Zalo)",
+          "contact_name": "Khoa",
+          "contact_avatar": "Cool male anime character, silver hair, sharp eyes, stylish jacket",
+          "keyboard": "Virtual keyboard visible and in use"
+        },
+        "mood_and_atmosphere": "Frantic, excited, urgent, naive happiness, energetic",
+        "style": "Photorealistic, cinematic, dynamic, high detail, vibrant colors from screens"
+      },
+      "negative_prompt": {
+        "vi": "bàn tay xấu, biến dạng, 6 ngón, văn bản trên màn hình bị mờ, giao diện chung chung, chữ ký, watermark, hình vẽ xấu.",
+        "en": "deformed hands, ugly hands, extra fingers, blurry on-screen text, generic interface, signature, watermark, poorly drawn."
+      },
+      "technical_parameters": {
+        "aspect_ratio": "9:16 (Vertical orientation, perfect for a phone screen)",
+        "render_engine_suggestion": "Use a model capable of photorealism and detailed hands, like Midjourney V6, DALL-E 3, or Stable Diffusion with appropriate checkpoints."
+      }
+    },
+  "model": "gemini-2.5-flash-image-preview",
+  "image_save_path": "image/generated_chat_image.png"
+}
+   
